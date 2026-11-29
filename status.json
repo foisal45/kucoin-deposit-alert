@@ -472,7 +472,7 @@
   "KSM:statemine": {
     "coin": "KSM",
     "network": "Asset Hub Kusama",
-    "enabled": true
+    "enabled": false
   },
   "XNS:xns": {
     "coin": "XNS",
