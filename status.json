@@ -197,7 +197,7 @@
   "XTZ:xtz": {
     "coin": "XTZ",
     "network": "XTZ",
-    "enabled": true
+    "enabled": false
   },
   "BNB:bsc": {
     "coin": "BNB",
@@ -472,7 +472,7 @@
   "KSM:statemine": {
     "coin": "KSM",
     "network": "Asset Hub Kusama",
-    "enabled": false
+    "enabled": true
   },
   "XNS:xns": {
     "coin": "XNS",
@@ -4252,12 +4252,12 @@
   "LUNC:lunc": {
     "coin": "LUNC",
     "network": "LUNC",
-    "enabled": true
+    "enabled": false
   },
   "USTC:lunc": {
     "coin": "USTC",
     "network": "LUNC",
-    "enabled": true
+    "enabled": false
   },
   "JASMY3L:eth": {
     "coin": "JASMY3L",
@@ -5922,12 +5922,12 @@
   "CYBER:optimism": {
     "coin": "CYBER",
     "network": "OPTIMISM",
-    "enabled": false
+    "enabled": true
   },
   "CYBER:eth": {
     "coin": "CYBER",
     "network": "ERC20",
-    "enabled": false
+    "enabled": true
   },
   "MEME:eth": {
     "coin": "MEME",
@@ -7712,7 +7712,7 @@
   "SUPRA:supra": {
     "coin": "SUPRA",
     "network": "Supra",
-    "enabled": true
+    "enabled": false
   },
   "SAMO:sol": {
     "coin": "SAMO",
@@ -10982,7 +10982,7 @@
   "EVAA:ton": {
     "coin": "EVAA",
     "network": "TON",
-    "enabled": true
+    "enabled": false
   },
   "EVAA:bsc": {
     "coin": "EVAA",
@@ -10992,7 +10992,7 @@
   "EVAA:ton2": {
     "coin": "EVAA",
     "network": "TON",
-    "enabled": true
+    "enabled": false
   },
   "VAYLA:bsc": {
     "coin": "VAYLA",
@@ -12442,7 +12442,7 @@
   "USDT:xtz": {
     "coin": "USDT",
     "network": "XTZ",
-    "enabled": true
+    "enabled": false
   },
   "USDT:arbitrum": {
     "coin": "USDT",
