@@ -137,7 +137,7 @@
   "ATOM:atom": {
     "coin": "ATOM",
     "network": "ATOM",
-    "enabled": true
+    "enabled": false
   },
   "CHR:eth": {
     "coin": "CHR",
@@ -197,7 +197,7 @@
   "XTZ:xtz": {
     "coin": "XTZ",
     "network": "XTZ",
-    "enabled": false
+    "enabled": true
   },
   "BNB:bsc": {
     "coin": "BNB",
@@ -4252,12 +4252,12 @@
   "LUNC:lunc": {
     "coin": "LUNC",
     "network": "LUNC",
-    "enabled": false
+    "enabled": true
   },
   "USTC:lunc": {
     "coin": "USTC",
     "network": "LUNC",
-    "enabled": false
+    "enabled": true
   },
   "JASMY3L:eth": {
     "coin": "JASMY3L",
@@ -7712,7 +7712,7 @@
   "SUPRA:supra": {
     "coin": "SUPRA",
     "network": "Supra",
-    "enabled": false
+    "enabled": true
   },
   "SAMO:sol": {
     "coin": "SAMO",
@@ -8772,7 +8772,7 @@
   "SHM:shardeum": {
     "coin": "SHM",
     "network": "Shardeum",
-    "enabled": true
+    "enabled": false
   },
   "DOOD:sol": {
     "coin": "DOOD",
@@ -9267,7 +9267,7 @@
   "SPYX:sol": {
     "coin": "SPYX",
     "network": "SOL",
-    "enabled": false
+    "enabled": true
   },
   "CRCLX:sol": {
     "coin": "CRCLX",
@@ -10192,7 +10192,7 @@
   "ZIG:zigchain": {
     "coin": "ZIG",
     "network": "Zig Finance",
-    "enabled": true
+    "enabled": false
   },
   "UDS:eth": {
     "coin": "UDS",
@@ -11137,6 +11137,26 @@
   "GAIB:eth": {
     "coin": "GAIB",
     "network": "ERC20",
+    "enabled": true
+  },
+  "QQQX:sol": {
+    "coin": "QQQX",
+    "network": "SOL",
+    "enabled": true
+  },
+  "SNDKX:sol": {
+    "coin": "SNDKX",
+    "network": "SOL",
+    "enabled": true
+  },
+  "GOOGLX:sol": {
+    "coin": "GOOGLX",
+    "network": "SOL",
+    "enabled": true
+  },
+  "MUX:sol": {
+    "coin": "MUX",
+    "network": "SOL",
     "enabled": true
   },
   "VSYS:vsys": {
@@ -12442,7 +12462,7 @@
   "USDT:xtz": {
     "coin": "USDT",
     "network": "XTZ",
-    "enabled": false
+    "enabled": true
   },
   "USDT:arbitrum": {
     "coin": "USDT",
