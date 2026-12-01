@@ -5752,7 +5752,7 @@
   "LYX:lukso": {
     "coin": "LYX",
     "network": "LUKSO",
-    "enabled": false
+    "enabled": true
   },
   "DCK:bsc": {
     "coin": "DCK",
@@ -7022,7 +7022,7 @@
   "ARTFI:sui": {
     "coin": "ARTFI",
     "network": "SUI",
-    "enabled": true
+    "enabled": false
   },
   "COOKIE:bsc": {
     "coin": "COOKIE",
@@ -7732,7 +7732,7 @@
   "VERONA:xion": {
     "coin": "VERONA",
     "network": "Verona",
-    "enabled": true
+    "enabled": false
   },
   "VIRTUAL:base": {
     "coin": "VIRTUAL",
@@ -9287,7 +9287,7 @@
   "NVDAX:sol": {
     "coin": "NVDAX",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "MANYU:eth": {
     "coin": "MANYU",
@@ -10027,7 +10027,7 @@
   "CC:canton": {
     "coin": "CC",
     "network": "Canton Network",
-    "enabled": true
+    "enabled": false
   },
   "TRUST:base": {
     "coin": "TRUST",
@@ -10607,7 +10607,7 @@
   "MEGA:megaeth": {
     "coin": "MEGA",
     "network": "megaETH",
-    "enabled": true
+    "enabled": false
   },
   "GENIUS:bsc": {
     "coin": "GENIUS",
@@ -11087,7 +11087,7 @@
   "NVDAON:sol": {
     "coin": "NVDAON",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "METAON:sol": {
     "coin": "METAON",
