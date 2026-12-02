@@ -137,7 +137,7 @@
   "ATOM:atom": {
     "coin": "ATOM",
     "network": "ATOM",
-    "enabled": false
+    "enabled": true
   },
   "CHR:eth": {
     "coin": "CHR",
@@ -4252,12 +4252,12 @@
   "LUNC:lunc": {
     "coin": "LUNC",
     "network": "LUNC",
-    "enabled": true
+    "enabled": false
   },
   "USTC:lunc": {
     "coin": "USTC",
     "network": "LUNC",
-    "enabled": true
+    "enabled": false
   },
   "JASMY3L:eth": {
     "coin": "JASMY3L",
@@ -7732,7 +7732,7 @@
   "VERONA:xion": {
     "coin": "VERONA",
     "network": "Verona",
-    "enabled": false
+    "enabled": true
   },
   "VIRTUAL:base": {
     "coin": "VIRTUAL",
@@ -8772,7 +8772,7 @@
   "SHM:shardeum": {
     "coin": "SHM",
     "network": "Shardeum",
-    "enabled": false
+    "enabled": true
   },
   "DOOD:sol": {
     "coin": "DOOD",
@@ -9287,7 +9287,7 @@
   "NVDAX:sol": {
     "coin": "NVDAX",
     "network": "SOL",
-    "enabled": false
+    "enabled": true
   },
   "MANYU:eth": {
     "coin": "MANYU",
@@ -9532,7 +9532,7 @@
   "BTR:bitlayer": {
     "coin": "BTR",
     "network": "Bitlayer",
-    "enabled": true
+    "enabled": false
   },
   "FST:bsc": {
     "coin": "FST",
@@ -10027,7 +10027,7 @@
   "CC:canton": {
     "coin": "CC",
     "network": "Canton Network",
-    "enabled": false
+    "enabled": true
   },
   "TRUST:base": {
     "coin": "TRUST",
@@ -10472,7 +10472,7 @@
   "MANTRA:mantra": {
     "coin": "MANTRA",
     "network": "Mantra",
-    "enabled": true
+    "enabled": false
   },
   "NEXI:eth": {
     "coin": "NEXI",
@@ -10607,7 +10607,7 @@
   "MEGA:megaeth": {
     "coin": "MEGA",
     "network": "megaETH",
-    "enabled": false
+    "enabled": true
   },
   "GENIUS:bsc": {
     "coin": "GENIUS",
@@ -11087,7 +11087,7 @@
   "NVDAON:sol": {
     "coin": "NVDAON",
     "network": "SOL",
-    "enabled": false
+    "enabled": true
   },
   "METAON:sol": {
     "coin": "METAON",
