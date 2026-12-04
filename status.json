@@ -1607,7 +1607,7 @@
   "TLOS:tlosevm": {
     "coin": "TLOS",
     "network": "TELOS(EVM)",
-    "enabled": false
+    "enabled": true
   },
   "TLOS:bsc": {
     "coin": "TLOS",
@@ -3662,7 +3662,7 @@
   "APE:eth": {
     "coin": "APE",
     "network": "ERC20",
-    "enabled": false
+    "enabled": true
   },
   "APE:kcc": {
     "coin": "APE",
@@ -4647,12 +4647,12 @@
   "GRAM:ton": {
     "coin": "GRAM",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "GRAM:ton2": {
     "coin": "GRAM",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "HIMEEBITS:eth": {
     "coin": "HIMEEBITS",
@@ -4702,7 +4702,7 @@
   "AZERO:azero": {
     "coin": "AZERO",
     "network": "AZERO",
-    "enabled": true
+    "enabled": false
   },
   "BEATOLD:matic": {
     "coin": "BEATOLD",
@@ -4847,7 +4847,7 @@
   "HIGH:eth": {
     "coin": "HIGH",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "KINGOLD:eth": {
     "coin": "KINGOLD",
@@ -6292,7 +6292,7 @@
   "ALEX:stx": {
     "coin": "ALEX",
     "network": "STX",
-    "enabled": true
+    "enabled": false
   },
   "ZKF:eth": {
     "coin": "ZKF",
@@ -6342,7 +6342,7 @@
   "NEON:sol": {
     "coin": "NEON",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "ISSP:sui": {
     "coin": "ISSP",
@@ -6642,7 +6642,7 @@
   "MPC:partisia": {
     "coin": "MPC",
     "network": "PARTISIA",
-    "enabled": true
+    "enabled": false
   },
   "ZKJ:eth": {
     "coin": "ZKJ",
@@ -6892,12 +6892,12 @@
   "NOT:ton": {
     "coin": "NOT",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "NOT:ton2": {
     "coin": "NOT",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "PIT:bsc": {
     "coin": "PIT",
@@ -7217,12 +7217,12 @@
   "DOGS:ton": {
     "coin": "DOGS",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "DOGS:ton2": {
     "coin": "DOGS",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "CAT:bsc": {
     "coin": "CAT",
@@ -7252,17 +7252,17 @@
   "CHO:eth": {
     "coin": "CHO",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "CATI:ton": {
     "coin": "CATI",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "CATI:ton2": {
     "coin": "CATI",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "RMV:matic": {
     "coin": "RMV",
@@ -7342,12 +7342,12 @@
   "HMSTR:ton": {
     "coin": "HMSTR",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "HMSTR:ton2": {
     "coin": "HMSTR",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "LAY3R:bsc": {
     "coin": "LAY3R",
@@ -7642,12 +7642,12 @@
   "MAJOR:ton": {
     "coin": "MAJOR",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "MAJOR:ton2": {
     "coin": "MAJOR",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "RWA:base": {
     "coin": "RWA",
@@ -9237,12 +9237,12 @@
   "RION:aptos": {
     "coin": "RION",
     "network": "APT",
-    "enabled": true
+    "enabled": false
   },
   "RION:bsc": {
     "coin": "RION",
     "network": "BEP20",
-    "enabled": true
+    "enabled": false
   },
   "TRN:arbitrum": {
     "coin": "TRN",
@@ -9987,7 +9987,7 @@
   "EAT:sol": {
     "coin": "EAT",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "BOS:eth": {
     "coin": "BOS",
@@ -10457,7 +10457,7 @@
   "IDOS:arbitrum": {
     "coin": "IDOS",
     "network": "ARBITRUM",
-    "enabled": true
+    "enabled": false
   },
   "NOON:eth": {
     "coin": "NOON",
@@ -10597,7 +10597,7 @@
   "ASSET:eth": {
     "coin": "ASSET",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "BABYSHARK:bsc": {
     "coin": "BABYSHARK",
@@ -10622,12 +10622,12 @@
   "TAC:ton": {
     "coin": "TAC",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "TAC:ton2": {
     "coin": "TAC",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "METADAO:sol": {
     "coin": "METADAO",
@@ -11017,7 +11017,7 @@
   "RITUAL:ritual": {
     "coin": "RITUAL",
     "network": "Ritual Chain",
-    "enabled": false
+    "enabled": true
   },
   "SKYAI:bsc": {
     "coin": "SKYAI",
@@ -12397,7 +12397,7 @@
   "USDT:ton2": {
     "coin": "USDT",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "USDT:kcc": {
     "coin": "USDT",
@@ -12412,7 +12412,7 @@
   "USDT:ton": {
     "coin": "USDT",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "USDT:bsc": {
     "coin": "USDT",
