@@ -11152,7 +11152,7 @@
   "GOOGLX:sol": {
     "coin": "GOOGLX",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "MUX:sol": {
     "coin": "MUX",
