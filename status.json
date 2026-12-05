@@ -1607,7 +1607,7 @@
   "TLOS:tlosevm": {
     "coin": "TLOS",
     "network": "TELOS(EVM)",
-    "enabled": true
+    "enabled": false
   },
   "TLOS:bsc": {
     "coin": "TLOS",
