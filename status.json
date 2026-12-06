@@ -1607,7 +1607,7 @@
   "TLOS:tlosevm": {
     "coin": "TLOS",
     "network": "TELOS(EVM)",
-    "enabled": false
+    "enabled": true
   },
   "TLOS:bsc": {
     "coin": "TLOS",
@@ -9532,7 +9532,7 @@
   "BTR:bitlayer": {
     "coin": "BTR",
     "network": "Bitlayer",
-    "enabled": false
+    "enabled": true
   },
   "FST:bsc": {
     "coin": "FST",
@@ -11152,7 +11152,7 @@
   "GOOGLX:sol": {
     "coin": "GOOGLX",
     "network": "SOL",
-    "enabled": false
+    "enabled": true
   },
   "MUX:sol": {
     "coin": "MUX",
