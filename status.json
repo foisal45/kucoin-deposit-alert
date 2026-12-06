@@ -10982,7 +10982,7 @@
   "EVAA:ton": {
     "coin": "EVAA",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "EVAA:bsc": {
     "coin": "EVAA",
@@ -10992,7 +10992,7 @@
   "EVAA:ton2": {
     "coin": "EVAA",
     "network": "TON",
-    "enabled": false
+    "enabled": true
   },
   "VAYLA:bsc": {
     "coin": "VAYLA",
