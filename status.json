@@ -6402,7 +6402,7 @@
   "ZETA:zeta": {
     "coin": "ZETA",
     "network": "ZetaChain",
-    "enabled": true
+    "enabled": false
   },
   "ZETA:eth": {
     "coin": "ZETA",
@@ -12212,17 +12212,17 @@
   "TEL:matic": {
     "coin": "TEL",
     "network": "Polygon POS",
-    "enabled": true
+    "enabled": false
   },
   "TEL:eth": {
     "coin": "TEL",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "TEL:kcc": {
     "coin": "TEL",
     "network": "KCC",
-    "enabled": true
+    "enabled": false
   },
   "TFD:eth": {
     "coin": "TFD",
