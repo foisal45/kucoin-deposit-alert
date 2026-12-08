@@ -4327,7 +4327,7 @@
   "CSPR:cspr": {
     "coin": "CSPR",
     "network": "Casper",
-    "enabled": true
+    "enabled": false
   },
   "FORT:eth": {
     "coin": "FORT",
@@ -8494,6 +8494,11 @@
     "network": "ERC20",
     "enabled": true
   },
+  "EPIC:base": {
+    "coin": "EPIC",
+    "network": "Base",
+    "enabled": true
+  },
   "SLING:arbitrum": {
     "coin": "SLING",
     "network": "ARBITRUM",
@@ -12557,7 +12562,7 @@
   "ZIL:zilliqa2": {
     "coin": "ZIL",
     "network": "Zilliqa 2",
-    "enabled": true
+    "enabled": false
   },
   "ZINC:eth": {
     "coin": "ZINC",
