@@ -1512,7 +1512,7 @@
   "XDC:xdc": {
     "coin": "XDC",
     "network": "XDC",
-    "enabled": true
+    "enabled": false
   },
   "CWS:bsc": {
     "coin": "CWS",
@@ -3157,7 +3157,7 @@
   "KAVA:kavaevm": {
     "coin": "KAVA",
     "network": "KAVA EVM Co-Chain",
-    "enabled": true
+    "enabled": false
   },
   "LIKE:sol": {
     "coin": "LIKE",
@@ -4327,7 +4327,7 @@
   "CSPR:cspr": {
     "coin": "CSPR",
     "network": "Casper",
-    "enabled": false
+    "enabled": true
   },
   "FORT:eth": {
     "coin": "FORT",
@@ -9132,7 +9132,7 @@
   "NODE:eth": {
     "coin": "NODE",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "ECHO:aptos": {
     "coin": "ECHO",
@@ -10987,7 +10987,7 @@
   "EVAA:ton": {
     "coin": "EVAA",
     "network": "TON",
-    "enabled": true
+    "enabled": false
   },
   "EVAA:bsc": {
     "coin": "EVAA",
@@ -10997,7 +10997,7 @@
   "EVAA:ton2": {
     "coin": "EVAA",
     "network": "TON",
-    "enabled": true
+    "enabled": false
   },
   "VAYLA:bsc": {
     "coin": "VAYLA",
@@ -11167,6 +11167,16 @@
   "PWT:bsc": {
     "coin": "PWT",
     "network": "BEP20",
+    "enabled": true
+  },
+  "TAKE:bsc": {
+    "coin": "TAKE",
+    "network": "BEP20",
+    "enabled": true
+  },
+  "STRN:eth": {
+    "coin": "STRN",
+    "network": "ERC20",
     "enabled": true
   },
   "VSYS:vsys": {
@@ -12342,7 +12352,7 @@
   "USDC:xdc": {
     "coin": "USDC",
     "network": "XDC",
-    "enabled": true
+    "enabled": false
   },
   "USDC:matic": {
     "coin": "USDC",
@@ -12562,7 +12572,7 @@
   "ZIL:zilliqa2": {
     "coin": "ZIL",
     "network": "Zilliqa 2",
-    "enabled": false
+    "enabled": true
   },
   "ZINC:eth": {
     "coin": "ZINC",
