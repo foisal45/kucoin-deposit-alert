@@ -572,7 +572,7 @@
   "STX:stx": {
     "coin": "STX",
     "network": "STX",
-    "enabled": true
+    "enabled": false
   },
   "USDN:waves": {
     "coin": "USDN",
@@ -10032,7 +10032,7 @@
   "CC:canton": {
     "coin": "CC",
     "network": "Canton Network",
-    "enabled": true
+    "enabled": false
   },
   "TRUST:base": {
     "coin": "TRUST",
