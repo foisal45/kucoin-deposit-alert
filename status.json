@@ -372,7 +372,7 @@
   "LUNA:terra": {
     "coin": "LUNA",
     "network": "TERRA",
-    "enabled": true
+    "enabled": false
   },
   "SDT:eth": {
     "coin": "SDT",
@@ -572,7 +572,7 @@
   "STX:stx": {
     "coin": "STX",
     "network": "STX",
-    "enabled": false
+    "enabled": true
   },
   "USDN:waves": {
     "coin": "USDN",
@@ -1512,7 +1512,7 @@
   "XDC:xdc": {
     "coin": "XDC",
     "network": "XDC",
-    "enabled": false
+    "enabled": true
   },
   "CWS:bsc": {
     "coin": "CWS",
@@ -10032,7 +10032,7 @@
   "CC:canton": {
     "coin": "CC",
     "network": "Canton Network",
-    "enabled": false
+    "enabled": true
   },
   "TRUST:base": {
     "coin": "TRUST",
@@ -10427,7 +10427,7 @@
   "9BIT:sol": {
     "coin": "9BIT",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "UP:base": {
     "coin": "UP",
@@ -10948,6 +10948,11 @@
     "coin": "ON",
     "network": "ERC20",
     "enabled": true
+  },
+  "FUSD:eth": {
+    "coin": "FUSD",
+    "network": "ERC20",
+    "enabled": false
   },
   "CENT:incentiv": {
     "coin": "CENT",
@@ -12352,7 +12357,7 @@
   "USDC:xdc": {
     "coin": "USDC",
     "network": "XDC",
-    "enabled": false
+    "enabled": true
   },
   "USDC:matic": {
     "coin": "USDC",
