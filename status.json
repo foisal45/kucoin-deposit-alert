@@ -372,7 +372,7 @@
   "LUNA:terra": {
     "coin": "LUNA",
     "network": "TERRA",
-    "enabled": false
+    "enabled": true
   },
   "SDT:eth": {
     "coin": "SDT",
@@ -6404,6 +6404,11 @@
     "network": "ZetaChain",
     "enabled": false
   },
+  "ZETA:sol": {
+    "coin": "ZETA",
+    "network": "SOL",
+    "enabled": true
+  },
   "ZETA:eth": {
     "coin": "ZETA",
     "network": "ERC20",
@@ -8702,7 +8707,7 @@
   "INIT:init": {
     "coin": "INIT",
     "network": "Initia",
-    "enabled": false
+    "enabled": true
   },
   "DOLO:bera": {
     "coin": "DOLO",
@@ -11182,6 +11187,11 @@
   "STRN:eth": {
     "coin": "STRN",
     "network": "ERC20",
+    "enabled": true
+  },
+  "PREDICT:bsc": {
+    "coin": "PREDICT",
+    "network": "BEP20",
     "enabled": true
   },
   "VSYS:vsys": {
