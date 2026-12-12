@@ -11057,7 +11057,7 @@
   "METAX:sol": {
     "coin": "METAX",
     "network": "SOL",
-    "enabled": false
+    "enabled": true
   },
   "IDOL:bsc": {
     "coin": "IDOL",
