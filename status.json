@@ -7567,7 +7567,7 @@
   "PNUT:sol": {
     "coin": "PNUT",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "NS:sui": {
     "coin": "NS",
@@ -11057,7 +11057,7 @@
   "METAX:sol": {
     "coin": "METAX",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "IDOL:bsc": {
     "coin": "IDOL",
@@ -11142,7 +11142,7 @@
   "VERITY:eth": {
     "coin": "VERITY",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "KNTQ:hyperevm": {
     "coin": "KNTQ",
