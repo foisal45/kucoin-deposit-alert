@@ -3732,12 +3732,12 @@
   "CFX:cfxcore": {
     "coin": "CFX",
     "network": "CFXCORE",
-    "enabled": true
+    "enabled": false
   },
   "CFX:cfx": {
     "coin": "CFX",
     "network": "CFX",
-    "enabled": true
+    "enabled": false
   },
   "XCN:bsc": {
     "coin": "XCN",
@@ -12452,7 +12452,7 @@
   "USDT:cfx": {
     "coin": "USDT",
     "network": "CFX",
-    "enabled": true
+    "enabled": false
   },
   "USDT:stable": {
     "coin": "USDT",
