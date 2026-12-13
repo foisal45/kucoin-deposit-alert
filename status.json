@@ -1622,7 +1622,7 @@
   "TLOS:tlos": {
     "coin": "TLOS",
     "network": "TELOS",
-    "enabled": true
+    "enabled": false
   },
   "NIF:eth": {
     "coin": "NIF",
@@ -6782,7 +6782,7 @@
   "MAPO:mapo": {
     "coin": "MAPO",
     "network": "Mapo",
-    "enabled": true
+    "enabled": false
   },
   "MERL:merlin": {
     "coin": "MERL",
@@ -11191,6 +11191,11 @@
   },
   "PREDICT:bsc": {
     "coin": "PREDICT",
+    "network": "BEP20",
+    "enabled": true
+  },
+  "PHELIX:bsc": {
+    "coin": "PHELIX",
     "network": "BEP20",
     "enabled": true
   },
