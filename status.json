@@ -2047,7 +2047,7 @@
   "NEAR:near": {
     "coin": "NEAR",
     "network": "NEAR",
-    "enabled": false
+    "enabled": true
   },
   "OOE:bsc": {
     "coin": "OOE",
@@ -9477,7 +9477,7 @@
   "PUBLIC:near": {
     "coin": "PUBLIC",
     "network": "NEAR",
-    "enabled": false
+    "enabled": true
   },
   "OPAD:bsc": {
     "coin": "OPAD",
@@ -12402,7 +12402,7 @@
   "USDC:near": {
     "coin": "USDC",
     "network": "NEAR",
-    "enabled": false
+    "enabled": true
   },
   "USDC:base": {
     "coin": "USDC",
@@ -12487,7 +12487,7 @@
   "USDT:near": {
     "coin": "USDT",
     "network": "NEAR",
-    "enabled": false
+    "enabled": true
   },
   "USDT:trx": {
     "coin": "USDT",
