@@ -1607,7 +1607,7 @@
   "TLOS:tlosevm": {
     "coin": "TLOS",
     "network": "TELOS(EVM)",
-    "enabled": true
+    "enabled": false
   },
   "TLOS:bsc": {
     "coin": "TLOS",
@@ -8707,7 +8707,7 @@
   "INIT:init": {
     "coin": "INIT",
     "network": "Initia",
-    "enabled": true
+    "enabled": false
   },
   "DOLO:bera": {
     "coin": "DOLO",
