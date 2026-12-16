@@ -817,7 +817,7 @@
   "FIL:fil": {
     "coin": "FIL",
     "network": "FIL",
-    "enabled": false
+    "enabled": true
   },
   "COMB:eth": {
     "coin": "COMB",
@@ -2799,8 +2799,8 @@
     "network": "ERC20",
     "enabled": true
   },
-  "CPOOL:eth": {
-    "coin": "CPOOL",
+  "CPOOLOLD:eth": {
+    "coin": "CPOOLOLD",
     "network": "ERC20",
     "enabled": false
   },
@@ -3732,12 +3732,12 @@
   "CFX:cfxcore": {
     "coin": "CFX",
     "network": "CFXCORE",
-    "enabled": false
+    "enabled": true
   },
   "CFX:cfx": {
     "coin": "CFX",
     "network": "CFX",
-    "enabled": false
+    "enabled": true
   },
   "XCN:bsc": {
     "coin": "XCN",
@@ -12462,7 +12462,7 @@
   "USDT:cfx": {
     "coin": "USDT",
     "network": "CFX",
-    "enabled": false
+    "enabled": true
   },
   "USDT:stable": {
     "coin": "USDT",
