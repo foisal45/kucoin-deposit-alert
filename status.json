@@ -2042,7 +2042,7 @@
   "NEAR:near": {
     "coin": "NEAR",
     "network": "NEAR",
-    "enabled": true
+    "enabled": false
   },
   "OOE:bsc": {
     "coin": "OOE",
@@ -2702,7 +2702,7 @@
   "INJ:inj": {
     "coin": "INJ",
     "network": "INJ",
-    "enabled": false
+    "enabled": true
   },
   "NFTB:bsc": {
     "coin": "NFTB",
@@ -3522,7 +3522,7 @@
   "ASTR:astr": {
     "coin": "ASTR",
     "network": "ASTR",
-    "enabled": true
+    "enabled": false
   },
   "ERTHA:bsc": {
     "coin": "ERTHA",
@@ -4057,7 +4057,7 @@
   "AKT:akt": {
     "coin": "AKT",
     "network": "AKT",
-    "enabled": false
+    "enabled": true
   },
   "FSN:fsn": {
     "coin": "FSN",
@@ -8907,7 +8907,7 @@
   "LAT:platon": {
     "coin": "LAT",
     "network": "PlatON",
-    "enabled": true
+    "enabled": false
   },
   "B:bsc": {
     "coin": "B",
@@ -9472,7 +9472,7 @@
   "PUBLIC:near": {
     "coin": "PUBLIC",
     "network": "NEAR",
-    "enabled": true
+    "enabled": false
   },
   "OPAD:bsc": {
     "coin": "OPAD",
@@ -11707,7 +11707,7 @@
   "GAS:neon3": {
     "coin": "GAS",
     "network": "NEON3",
-    "enabled": true
+    "enabled": false
   },
   "GAT:eth": {
     "coin": "GAT",
@@ -11982,7 +11982,7 @@
   "NEO:neon3": {
     "coin": "NEO",
     "network": "NEON3",
-    "enabled": true
+    "enabled": false
   },
   "NULS:nuls": {
     "coin": "NULS",
@@ -12402,7 +12402,7 @@
   "USDC:near": {
     "coin": "USDC",
     "network": "NEAR",
-    "enabled": true
+    "enabled": false
   },
   "USDC:base": {
     "coin": "USDC",
@@ -12487,7 +12487,7 @@
   "USDT:near": {
     "coin": "USDT",
     "network": "NEAR",
-    "enabled": true
+    "enabled": false
   },
   "USDT:trx": {
     "coin": "USDT",
