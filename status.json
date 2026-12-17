@@ -247,7 +247,7 @@
   "ZEC:zec": {
     "coin": "ZEC",
     "network": "ZEC",
-    "enabled": false
+    "enabled": true
   },
   "WXT:xlm": {
     "coin": "WXT",
@@ -2702,7 +2702,7 @@
   "INJ:inj": {
     "coin": "INJ",
     "network": "INJ",
-    "enabled": true
+    "enabled": false
   },
   "NFTB:bsc": {
     "coin": "NFTB",
@@ -3632,7 +3632,7 @@
   "METIS:metis": {
     "coin": "METIS",
     "network": "METIS",
-    "enabled": true
+    "enabled": false
   },
   "WALOLD:bsc": {
     "coin": "WALOLD",
@@ -4057,7 +4057,7 @@
   "AKT:akt": {
     "coin": "AKT",
     "network": "AKT",
-    "enabled": true
+    "enabled": false
   },
   "FSN:fsn": {
     "coin": "FSN",
