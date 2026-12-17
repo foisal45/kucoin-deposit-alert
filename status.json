@@ -1607,17 +1607,17 @@
   "TLOS:bsc": {
     "coin": "TLOS",
     "network": "BEP20",
-    "enabled": true
+    "enabled": false
   },
   "TLOS:eth": {
     "coin": "TLOS",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "TLOS:tlos": {
     "coin": "TLOS",
     "network": "TELOS",
-    "enabled": true
+    "enabled": false
   },
   "NIF:eth": {
     "coin": "NIF",
@@ -2042,7 +2042,7 @@
   "NEAR:near": {
     "coin": "NEAR",
     "network": "NEAR",
-    "enabled": false
+    "enabled": true
   },
   "OOE:bsc": {
     "coin": "OOE",
@@ -9472,7 +9472,7 @@
   "PUBLIC:near": {
     "coin": "PUBLIC",
     "network": "NEAR",
-    "enabled": false
+    "enabled": true
   },
   "OPAD:bsc": {
     "coin": "OPAD",
@@ -11137,7 +11137,7 @@
   "VERITY:eth": {
     "coin": "VERITY",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "KNTQ:hyperevm": {
     "coin": "KNTQ",
@@ -12402,7 +12402,7 @@
   "USDC:near": {
     "coin": "USDC",
     "network": "NEAR",
-    "enabled": false
+    "enabled": true
   },
   "USDC:base": {
     "coin": "USDC",
@@ -12487,7 +12487,7 @@
   "USDT:near": {
     "coin": "USDT",
     "network": "NEAR",
-    "enabled": false
+    "enabled": true
   },
   "USDT:trx": {
     "coin": "USDT",
