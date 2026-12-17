@@ -247,7 +247,7 @@
   "ZEC:zec": {
     "coin": "ZEC",
     "network": "ZEC",
-    "enabled": true
+    "enabled": false
   },
   "WXT:xlm": {
     "coin": "WXT",
@@ -1604,11 +1604,6 @@
     "network": "GLQ",
     "enabled": false
   },
-  "TLOS:tlosevm": {
-    "coin": "TLOS",
-    "network": "TELOS(EVM)",
-    "enabled": false
-  },
   "TLOS:bsc": {
     "coin": "TLOS",
     "network": "BEP20",
@@ -2047,7 +2042,7 @@
   "NEAR:near": {
     "coin": "NEAR",
     "network": "NEAR",
-    "enabled": true
+    "enabled": false
   },
   "OOE:bsc": {
     "coin": "OOE",
@@ -9477,7 +9472,7 @@
   "PUBLIC:near": {
     "coin": "PUBLIC",
     "network": "NEAR",
-    "enabled": true
+    "enabled": false
   },
   "OPAD:bsc": {
     "coin": "OPAD",
@@ -10767,7 +10762,7 @@
   "NES:eth": {
     "coin": "NES",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "CAP:eth": {
     "coin": "CAP",
@@ -12407,7 +12402,7 @@
   "USDC:near": {
     "coin": "USDC",
     "network": "NEAR",
-    "enabled": true
+    "enabled": false
   },
   "USDC:base": {
     "coin": "USDC",
@@ -12492,7 +12487,7 @@
   "USDT:near": {
     "coin": "USDT",
     "network": "NEAR",
-    "enabled": true
+    "enabled": false
   },
   "USDT:trx": {
     "coin": "USDT",
