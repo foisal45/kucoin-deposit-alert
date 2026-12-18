@@ -2352,7 +2352,7 @@
   "HBAR:hbar": {
     "coin": "HBAR",
     "network": "HBAR",
-    "enabled": false
+    "enabled": true
   },
   "XPRT:xprt": {
     "coin": "XPRT",
@@ -10022,7 +10022,7 @@
   "PLAI:base": {
     "coin": "PLAI",
     "network": "Base",
-    "enabled": true
+    "enabled": false
   },
   "MMT:sui": {
     "coin": "MMT",
@@ -11122,7 +11122,7 @@
   "SPYON:sol": {
     "coin": "SPYON",
     "network": "SOL",
-    "enabled": false
+    "enabled": true
   },
   "CLEAR:eth": {
     "coin": "CLEAR",
@@ -11197,6 +11197,11 @@
   "GEN:base": {
     "coin": "GEN",
     "network": "Base",
+    "enabled": true
+  },
+  "POWER:bsc": {
+    "coin": "POWER",
+    "network": "BEP20",
     "enabled": true
   },
   "VSYS:vsys": {
@@ -11487,7 +11492,7 @@
   "DAG:dag": {
     "coin": "DAG",
     "network": "DAG",
-    "enabled": true
+    "enabled": false
   },
   "DAI:eth": {
     "coin": "DAI",
