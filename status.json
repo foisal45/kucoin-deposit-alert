@@ -2162,7 +2162,7 @@
   "GALA:eth": {
     "coin": "GALA",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "CIRUS:eth": {
     "coin": "CIRUS",
