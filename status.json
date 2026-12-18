@@ -7712,7 +7712,7 @@
   "SUPRA:supra": {
     "coin": "SUPRA",
     "network": "Supra",
-    "enabled": true
+    "enabled": false
   },
   "SAMO:sol": {
     "coin": "SAMO",
@@ -9652,7 +9652,7 @@
   "POP:bsc": {
     "coin": "POP",
     "network": "BEP20",
-    "enabled": true
+    "enabled": false
   },
   "PINGPONG:bsc": {
     "coin": "PINGPONG",
@@ -10957,7 +10957,7 @@
   "CENT:incentiv": {
     "coin": "CENT",
     "network": "incentiv",
-    "enabled": true
+    "enabled": false
   },
   "AAPLX:sol": {
     "coin": "AAPLX",
@@ -11203,6 +11203,11 @@
     "coin": "POWER",
     "network": "BEP20",
     "enabled": true
+  },
+  "ACENEW:bsc": {
+    "coin": "ACENEW",
+    "network": "BEP20",
+    "enabled": false
   },
   "VSYS:vsys": {
     "coin": "VSYS",
