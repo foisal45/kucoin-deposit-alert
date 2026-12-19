@@ -10957,7 +10957,7 @@
   "CENT:incentiv": {
     "coin": "CENT",
     "network": "incentiv",
-    "enabled": false
+    "enabled": true
   },
   "AAPLX:sol": {
     "coin": "AAPLX",
