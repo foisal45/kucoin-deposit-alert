@@ -9092,7 +9092,7 @@
   "MGO:mango": {
     "coin": "MGO",
     "network": "mgo",
-    "enabled": false
+    "enabled": true
   },
   "DMC:sui": {
     "coin": "DMC",
