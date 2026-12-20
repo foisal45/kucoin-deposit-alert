@@ -8312,7 +8312,7 @@
   "JELLYJELLY:sol": {
     "coin": "JELLYJELLY",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "BERA:bera": {
     "coin": "BERA",
@@ -9092,7 +9092,7 @@
   "MGO:mango": {
     "coin": "MGO",
     "network": "mgo",
-    "enabled": true
+    "enabled": false
   },
   "DMC:sui": {
     "coin": "DMC",
