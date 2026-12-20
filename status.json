@@ -197,7 +197,7 @@
   "XTZ:xtz": {
     "coin": "XTZ",
     "network": "XTZ",
-    "enabled": false
+    "enabled": true
   },
   "BNB:bsc": {
     "coin": "BNB",
@@ -12512,7 +12512,7 @@
   "USDT:xtz": {
     "coin": "USDT",
     "network": "XTZ",
-    "enabled": false
+    "enabled": true
   },
   "USDT:arbitrum": {
     "coin": "USDT",
