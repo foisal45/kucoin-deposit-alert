@@ -11112,7 +11112,7 @@
   "QQQON:sol": {
     "coin": "QQQON",
     "network": "SOL",
-    "enabled": false
+    "enabled": true
   },
   "MUON:sol": {
     "coin": "MUON",
@@ -11137,7 +11137,7 @@
   "VERITY:eth": {
     "coin": "VERITY",
     "network": "ERC20",
-    "enabled": false
+    "enabled": true
   },
   "KNTQ:hyperevm": {
     "coin": "KNTQ",
