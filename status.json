@@ -11112,7 +11112,7 @@
   "QQQON:sol": {
     "coin": "QQQON",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "MUON:sol": {
     "coin": "MUON",
