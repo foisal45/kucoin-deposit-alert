@@ -1142,7 +1142,7 @@
   "DOGE:doge": {
     "coin": "DOGE",
     "network": "DOGE",
-    "enabled": true
+    "enabled": false
   },
   "STRONG:eth": {
     "coin": "STRONG",
@@ -10599,10 +10599,10 @@
     "network": "SOL",
     "enabled": false
   },
-  "ASSET:eth": {
+  "ASSET:avaxc": {
     "coin": "ASSET",
-    "network": "ERC20",
-    "enabled": false
+    "network": "AVAX C-Chain",
+    "enabled": true
   },
   "BABYSHARK:bsc": {
     "coin": "BABYSHARK",
@@ -10627,12 +10627,12 @@
   "TAC:ton": {
     "coin": "TAC",
     "network": "TON",
-    "enabled": true
+    "enabled": false
   },
   "TAC:ton2": {
     "coin": "TAC",
     "network": "TON",
-    "enabled": true
+    "enabled": false
   },
   "METADAO:sol": {
     "coin": "METADAO",
