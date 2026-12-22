@@ -7812,12 +7812,12 @@
   "F:eth": {
     "coin": "F",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "F:base": {
     "coin": "F",
     "network": "Base",
-    "enabled": true
+    "enabled": false
   },
   "DOGEGOV:eth": {
     "coin": "DOGEGOV",
