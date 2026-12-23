@@ -10032,7 +10032,7 @@
   "CC:canton": {
     "coin": "CC",
     "network": "Canton Network",
-    "enabled": true
+    "enabled": false
   },
   "TRUST:base": {
     "coin": "TRUST",
@@ -10067,7 +10067,7 @@
   "ALLO:allora": {
     "coin": "ALLO",
     "network": "Allora",
-    "enabled": true
+    "enabled": false
   },
   "BMB:sol": {
     "coin": "BMB",
