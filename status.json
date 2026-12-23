@@ -8377,7 +8377,7 @@
   "HEI:eth": {
     "coin": "HEI",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "XOXO:base": {
     "coin": "XOXO",
@@ -11208,6 +11208,11 @@
     "coin": "ACENEW",
     "network": "BEP20",
     "enabled": false
+  },
+  "NEA:bsc": {
+    "coin": "NEA",
+    "network": "BEP20",
+    "enabled": true
   },
   "VSYS:vsys": {
     "coin": "VSYS",
