@@ -6592,7 +6592,7 @@
   "NIBI:nibiru": {
     "coin": "NIBI",
     "network": "Nibiru",
-    "enabled": true
+    "enabled": false
   },
   "ZEND:eth": {
     "coin": "ZEND",
