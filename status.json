@@ -1142,7 +1142,7 @@
   "DOGE:doge": {
     "coin": "DOGE",
     "network": "DOGE",
-    "enabled": false
+    "enabled": true
   },
   "STRONG:eth": {
     "coin": "STRONG",
@@ -3737,12 +3737,12 @@
   "XCN:bsc": {
     "coin": "XCN",
     "network": "BEP20",
-    "enabled": true
+    "enabled": false
   },
   "XCN:eth": {
     "coin": "XCN",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "XCN:base": {
     "coin": "XCN",
@@ -8597,7 +8597,7 @@
   "GUN:gunz": {
     "coin": "GUN",
     "network": "Gunz",
-    "enabled": true
+    "enabled": false
   },
   "DOMIN:klay": {
     "coin": "DOMIN",
@@ -10067,7 +10067,7 @@
   "ALLO:allora": {
     "coin": "ALLO",
     "network": "Allora",
-    "enabled": false
+    "enabled": true
   },
   "BMB:sol": {
     "coin": "BMB",
@@ -10957,7 +10957,7 @@
   "CENT:incentiv": {
     "coin": "CENT",
     "network": "incentiv",
-    "enabled": false
+    "enabled": true
   },
   "AAPLX:sol": {
     "coin": "AAPLX",
