@@ -10477,7 +10477,7 @@
   "MANTRA:mantra": {
     "coin": "MANTRA",
     "network": "Mantra",
-    "enabled": true
+    "enabled": false
   },
   "NEXI:eth": {
     "coin": "NEXI",
