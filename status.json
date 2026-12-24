@@ -7812,12 +7812,12 @@
   "F:eth": {
     "coin": "F",
     "network": "ERC20",
-    "enabled": false
+    "enabled": true
   },
   "F:base": {
     "coin": "F",
     "network": "Base",
-    "enabled": false
+    "enabled": true
   },
   "DOGEGOV:eth": {
     "coin": "DOGEGOV",
@@ -10032,7 +10032,7 @@
   "CC:canton": {
     "coin": "CC",
     "network": "Canton Network",
-    "enabled": false
+    "enabled": true
   },
   "TRUST:base": {
     "coin": "TRUST",
@@ -10477,7 +10477,7 @@
   "MANTRA:mantra": {
     "coin": "MANTRA",
     "network": "Mantra",
-    "enabled": false
+    "enabled": true
   },
   "NEXI:eth": {
     "coin": "NEXI",
@@ -10957,7 +10957,7 @@
   "CENT:incentiv": {
     "coin": "CENT",
     "network": "incentiv",
-    "enabled": true
+    "enabled": false
   },
   "AAPLX:sol": {
     "coin": "AAPLX",
