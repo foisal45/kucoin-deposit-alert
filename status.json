@@ -10917,7 +10917,7 @@
   "GNOT:gnot": {
     "coin": "GNOT",
     "network": "GNOT",
-    "enabled": true
+    "enabled": false
   },
   "LAPTOP:base": {
     "coin": "LAPTOP",
@@ -11137,7 +11137,7 @@
   "VERITY:eth": {
     "coin": "VERITY",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "KNTQ:hyperevm": {
     "coin": "KNTQ",
@@ -11167,7 +11167,7 @@
   "MUX:sol": {
     "coin": "MUX",
     "network": "SOL",
-    "enabled": false
+    "enabled": true
   },
   "PWT:bsc": {
     "coin": "PWT",
