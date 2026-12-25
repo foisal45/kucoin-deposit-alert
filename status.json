@@ -11167,7 +11167,7 @@
   "MUX:sol": {
     "coin": "MUX",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "PWT:bsc": {
     "coin": "PWT",
