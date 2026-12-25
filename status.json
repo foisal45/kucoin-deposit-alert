@@ -7577,7 +7577,7 @@
   "LUMIA:lumia": {
     "coin": "LUMIA",
     "network": "Lumia",
-    "enabled": true
+    "enabled": false
   },
   "HSK:hsk": {
     "coin": "HSK",
@@ -7982,7 +7982,7 @@
   "FUEL:eth": {
     "coin": "FUEL",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "HPOS10I:eth": {
     "coin": "HPOS10I",
