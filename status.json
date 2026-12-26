@@ -6317,7 +6317,7 @@
   "MANTA:manta": {
     "coin": "MANTA",
     "network": "Manta",
-    "enabled": true
+    "enabled": false
   },
   "ORCA:sol": {
     "coin": "ORCA",
