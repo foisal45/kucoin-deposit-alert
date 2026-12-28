@@ -11117,7 +11117,7 @@
   "MUON:sol": {
     "coin": "MUON",
     "network": "SOL",
-    "enabled": true
+    "enabled": false
   },
   "SPYON:sol": {
     "coin": "SPYON",
