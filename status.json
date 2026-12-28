@@ -3502,7 +3502,7 @@
   "CTC:eth": {
     "coin": "CTC",
     "network": "ERC20",
-    "enabled": true
+    "enabled": false
   },
   "LOVE:eth": {
     "coin": "LOVE",
@@ -7477,7 +7477,7 @@
   "SCR:scroll": {
     "coin": "SCR",
     "network": "scroll",
-    "enabled": true
+    "enabled": false
   },
   "GOAT:sol": {
     "coin": "GOAT",
@@ -7577,7 +7577,7 @@
   "LUMIA:lumia": {
     "coin": "LUMIA",
     "network": "Lumia",
-    "enabled": false
+    "enabled": true
   },
   "HSK:hsk": {
     "coin": "HSK",
