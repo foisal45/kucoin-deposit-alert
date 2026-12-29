@@ -372,7 +372,7 @@
   "LUNA:terra": {
     "coin": "LUNA",
     "network": "TERRA",
-    "enabled": true
+    "enabled": false
   },
   "SDT:eth": {
     "coin": "SDT",
@@ -10317,7 +10317,7 @@
   "ULTIMA:ultima": {
     "coin": "ULTIMA",
     "network": "Ultima",
-    "enabled": true
+    "enabled": false
   },
   "FRAX:fraxtal": {
     "coin": "FRAX",
