@@ -652,7 +652,7 @@
   "WAVES:waves": {
     "coin": "WAVES",
     "network": "WAVES",
-    "enabled": false
+    "enabled": true
   },
   "WAVES:eth": {
     "coin": "WAVES",
