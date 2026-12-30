@@ -8337,7 +8337,7 @@
   "DATA:story": {
     "coin": "DATA",
     "network": "Data Network",
-    "enabled": true
+    "enabled": false
   },
   "JAILSTOOL:sol": {
     "coin": "JAILSTOOL",
@@ -10237,7 +10237,7 @@
   "MIN:ada": {
     "coin": "MIN",
     "network": "ADA",
-    "enabled": true
+    "enabled": false
   },
   "HLS:eth": {
     "coin": "HLS",
