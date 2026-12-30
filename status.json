@@ -4782,7 +4782,7 @@
   "OSMO:osmo": {
     "coin": "OSMO",
     "network": "OSMO",
-    "enabled": false
+    "enabled": true
   },
   "FLR:flare": {
     "coin": "FLR",
@@ -6182,7 +6182,7 @@
   "TAO:tao": {
     "coin": "TAO",
     "network": "Bittensor",
-    "enabled": true
+    "enabled": false
   },
   "TURT:eth": {
     "coin": "TURT",
@@ -7712,7 +7712,7 @@
   "SUPRA:supra": {
     "coin": "SUPRA",
     "network": "Supra",
-    "enabled": false
+    "enabled": true
   },
   "SAMO:sol": {
     "coin": "SAMO",
@@ -10407,7 +10407,7 @@
   "WARD:base": {
     "coin": "WARD",
     "network": "Base",
-    "enabled": true
+    "enabled": false
   },
   "TRIA:eth": {
     "coin": "TRIA",
@@ -11212,6 +11212,11 @@
   "NEA:bsc": {
     "coin": "NEA",
     "network": "BEP20",
+    "enabled": true
+  },
+  "OCN:base": {
+    "coin": "OCN",
+    "network": "Base",
     "enabled": true
   },
   "VSYS:vsys": {
