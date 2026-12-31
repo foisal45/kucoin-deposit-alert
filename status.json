@@ -7564,6 +7564,11 @@
     "network": "SOL",
     "enabled": false
   },
+  "PNUT:robinhood": {
+    "coin": "PNUT",
+    "network": "Robinhood",
+    "enabled": true
+  },
   "NS:sui": {
     "coin": "NS",
     "network": "SUI",
