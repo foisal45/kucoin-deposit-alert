@@ -817,7 +817,7 @@
   "FIL:fil": {
     "coin": "FIL",
     "network": "FIL",
-    "enabled": true
+    "enabled": false
   },
   "COMB:eth": {
     "coin": "COMB",
