@@ -8602,7 +8602,7 @@
   "GUN:gunz": {
     "coin": "GUN",
     "network": "Gunz",
-    "enabled": false
+    "enabled": true
   },
   "DOMIN:klay": {
     "coin": "DOMIN",
